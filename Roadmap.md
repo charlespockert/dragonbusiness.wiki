@@ -96,6 +96,9 @@ Actions will generate a small amount of cash, which is stored in a buffer and re
 
 x% of the money released from the buffer will go to the player.
 
+
+Jobs will work much the same way as [AdventureMMO](https://github.com/Daniel12321/AdventureMMO), but instead of generating xp for leveling, it makes money which goes into a buffer.
+
 ## Economy
 
 // TODO
