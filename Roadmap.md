@@ -94,15 +94,13 @@ Actions will create money, much like a jobs plugin, actions generate small amoun
 
 Actions will generate a small amount of cash, which is stored in a buffer and released into the company every x amt of hours.
 
+x% of the money released from the buffer will go to the player.
+
 ## Economy
 
 // TODO
 
 ## Trade
-
-// TODO
-
-## Loans?
 
 // TODO
 
