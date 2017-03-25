@@ -12,9 +12,9 @@ Related Commands:
 
 Info includes:
 
-Pagination Title: companyName
-
-`CEO:<CEO>` 
+Pagination Title: companyName  
+  
+`CEO:<CEO>`  
 `Company Value: $<value>`  
 `Stocks: <stockAmt>`  
 `Managers: <player, player, player...>`  
@@ -22,51 +22,51 @@ Pagination Title: companyName
 
 
 ## Employees
+  
+`/c user <player>`  
 
-`/c user <player>`
+Pagination Title: Player Name  
+  
+`Company: <companyName or None>`  
+`Position: <CEO/Manager/Employee>`  
+`Balance: <personalBalance>`  
+`Portfolio: `  
+`<companyName - playerStockAmt - stockPercentage, `  
+`companyName - playerStockAmt - stockPercentage, `  
+`companyName - playerStockAmt - stockPercentage...>`  
 
-Pagination Title: Player Name
+## Stocks  
 
-`Company: <companyName or None>`
-`Position: <CEO/Manager/Employee>`
-`Balance: <personalBalance>`
-`Portfolio: `
-`<companyName - playerStockAmt - stockPercentage, `
-`companyName - playerStockAmt - stockPercentage, `
-`companyName - playerStockAmt - stockPercentage...>`
-
-## Stocks
-
-Each company starts with 1 stock, `total stock value = companyValue`
-For each milestone, company stocks double.
-`stockValue = companyValue ÷ stockAmt`
+Each company starts with 1 stock, `total stock value = companyValue`  
+For each milestone, company stocks double.  
+`stockValue = companyValue ÷ stockAmt`  
 
 
 ## Portfolio 
 
 Your stock portfolio list all Companies you have stocks in, the amount and what % of the company you own
 
-`/c portfolio` alias `/c port`
+`/c portfolio` alias `/c port`  
+  
+Pagination title: Portfolio  
+  
+`companyName - playerStockAmt - stockPercentage `  
+`companyName - playerStockAmt - stockPercentage `  
+`companyName - playerStockAmt - stockPercentage`  
+`...`  
 
-Pagination title: Portfolio
+This may be redundant as this info can be seen in `/c user`  
 
-`companyName - playerStockAmt - stockPercentage `
-`companyName - playerStockAmt - stockPercentage `
-`companyName - playerStockAmt - stockPercentage`
-`...`
-
-This may be redundant as this info can be seen in `/c user`
-
-## Stock Market
-
-`/c market`
-
-Pagination Title: Stock Market
-
-`companyName - marketStockAmt - stockAmt`
-`companyName - marketStockAmt - stockAmt`
-`companyName - marketStockAmt - stockAmt`
-`...`
+## Stock Market  
+  
+`/c market`  
+  
+Pagination Title: Stock Market  
+    
+`companyName - marketStockAmt - stockAmt`  
+`companyName - marketStockAmt - stockAmt`  
+`companyName - marketStockAmt - stockAmt`  
+`...`  
 
 ## Jobs
 
