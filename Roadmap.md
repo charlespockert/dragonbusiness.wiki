@@ -25,6 +25,7 @@ Cost specified in Config, max of 15 characters, no special characters.
 
 ## Employees
   
+Employees have no special commands, only make money for the company.
 
 `/c user <player>`  
 
@@ -37,6 +38,13 @@ Pagination Title: Player Name
 `<companyName - playerStockAmt - stockPercentage, `  
 `companyName - playerStockAmt - stockPercentage, `  
 `companyName - playerStockAmt - stockPercentage...>`  
+
+## Managers
+
+Managers have special permissions to allow them to invite new players (maybe some other things)  
+
+`/c promote <player>`  
+Promotes an employee to a manager
 
 ## Stocks  
 
@@ -105,6 +113,12 @@ After x hours, company loses x% of their value.
 ## Rules
 
 Companies store cash to 10 decimal places (the rest are rounded), but only 2 decimal players are shown. The large amount of decimal places will be due to having to divide small amounts of money into lots of stocks.
+
+
+If a player has more than x% of the stocks of a company, then can takeover a company. The player must be CEO of a company and the company must have a higher value than that of the company they wish to takeover  
+`/c takeover <companyName>`
+
+If takeover is successful, half the companyValue is added to your own companyValue, all employees from the company is moved into your company (managers will become employees) and the company is deleted. All stocks and value will be deleted.
 
 ## Milestones
 
