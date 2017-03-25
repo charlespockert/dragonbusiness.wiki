@@ -14,11 +14,11 @@ Info includes:
 
 Pagination Title: companyName
 
-`CEO:<CEO>`
-`Company Value: $<value>`
-`Stocks: <stockAmt>`
-`Managers: <player, player, player...>`
-`Employees: <player, player, player...>`
+`CEO:<CEO>` 
+`Company Value: $<value>`  
+`Stocks: <stockAmt>`  
+`Managers: <player, player, player...>`  
+`Employees: <player, player, player...>`  
 
 
 ## Employees
