@@ -147,6 +147,8 @@ Shows info on a player
 `/c gift <player> <companyName> <amount>` 
 Gifts a player a specified amount of stocks from a company  
 `/c portfolio <player>`  
-Shows the portfolio for the player
+Shows the portfolio for the player  
 `/c market`  
 Shows stocks on the market  
+`/c takeover <companyName>`  
+Take over a company
