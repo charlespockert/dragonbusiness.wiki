@@ -65,6 +65,7 @@ Pagination Title: Stock Market
 
 `companyName - marketStockAmt - stockAmt
 companyName - marketStockAmt - stockAmt
+companyName - marketStockAmt - stockAmt
 `
 
 
