@@ -6,25 +6,73 @@ Companies use the Sponge economy plugin to manage finances.
 
 A virtual bank account is created for the company, to hold their assets. 
 
-// TODO
+Related Commands:
+`/c info`
+ - Shows information of company using Pagination service.
+
+Info includes:
+
+Pagination Title: companyName
+
+`CEO:<CEO>
+Company Value: $<value>
+Stocks: <stockAmt>
+Managers: <player, player, player...>
+Employees: <player, player, player...>`
+
 
 ## Employees
 
-// TODO
+`/c user <player>`
 
-## Salary
+Pagination Title: Player Name
 
-// TODO
+`Company: <companyName or None>
+Position: <CEO/Manager/Employee>
+Balance: <personalBalance>
+Portfolio: 
+<companyName - playerStockAmt - stockPercentage, 
+companyName - playerStockAmt - stockPercentage, 
+companyName - playerStockAmt - stockPercentage...>`
+
+## Stocks
+
+Each company starts with 1 stock, `total stock value = companyValue`
+For each milestone, company stocks double.
+`stockValue = companyValue ÷ stockAmt`
+
+
+## Portfolio 
+
+Your stock portfolio list all Companies you have stocks in, the amount and what % of the company you own
+
+`/c portfolio` alias `/c port`
+
+Pagination title: Portfolio
+
+`<companyName - playerStockAmt - stockPercentage, 
+companyName - playerStockAmt - stockPercentage, 
+companyName - playerStockAmt - stockPercentage...>`
+
+
+This may be redundant as this info can be seen in `/c user`
+
+## Stock Market
+
+`/c market`
+
+Pagination Title: Stock Market
+
+`companyName - marketStockAmt - stockAmt
+companyName - marketStockAmt - stockAmt
+`
+
 
 ## Jobs
 
 // TODO
 
 ## Economy
-
-// TODO
-
-## Open Market
 
 // TODO
 
