@@ -86,6 +86,5 @@ Pagination Title: Stock Market
 
 ## Rules
 
-// TODO
-
+Companies store cash to 10 decimal places (the rest are rounded), but only 2 decimal players are shown. The large amount of decimal places will be due to having to divide small amounts of money into lots of stocks.
 
