@@ -14,11 +14,11 @@ Info includes:
 
 Pagination Title: companyName
 
-`CEO:<CEO>
-Company Value: $<value>
-Stocks: <stockAmt>
-Managers: <player, player, player...>
-Employees: <player, player, player...>`
+`CEO:<CEO>`
+`Company Value: $<value>`
+`Stocks: <stockAmt>`
+`Managers: <player, player, player...>`
+`Employees: <player, player, player...>`
 
 
 ## Employees
@@ -27,13 +27,13 @@ Employees: <player, player, player...>`
 
 Pagination Title: Player Name
 
-`Company: <companyName or None>
-Position: <CEO/Manager/Employee>
-Balance: <personalBalance>
-Portfolio: 
-<companyName - playerStockAmt - stockPercentage, 
-companyName - playerStockAmt - stockPercentage, 
-companyName - playerStockAmt - stockPercentage...>`
+`Company: <companyName or None>`
+`Position: <CEO/Manager/Employee>`
+`Balance: <personalBalance>`
+`Portfolio: `
+`<companyName - playerStockAmt - stockPercentage, `
+`companyName - playerStockAmt - stockPercentage, `
+`companyName - playerStockAmt - stockPercentage...>`
 
 ## Stocks
 
@@ -50,10 +50,10 @@ Your stock portfolio list all Companies you have stocks in, the amount and what 
 
 Pagination title: Portfolio
 
-`<companyName - playerStockAmt - stockPercentage, 
-companyName - playerStockAmt - stockPercentage, 
-companyName - playerStockAmt - stockPercentage...>`
-
+`companyName - playerStockAmt - stockPercentage `
+`companyName - playerStockAmt - stockPercentage `
+`companyName - playerStockAmt - stockPercentage`
+`...`
 
 This may be redundant as this info can be seen in `/c user`
 
@@ -63,11 +63,10 @@ This may be redundant as this info can be seen in `/c user`
 
 Pagination Title: Stock Market
 
-`companyName - marketStockAmt - stockAmt
-companyName - marketStockAmt - stockAmt
-companyName - marketStockAmt - stockAmt
-`
-
+`companyName - marketStockAmt - stockAmt`
+`companyName - marketStockAmt - stockAmt`
+`companyName - marketStockAmt - stockAmt`
+`...`
 
 ## Jobs
 
