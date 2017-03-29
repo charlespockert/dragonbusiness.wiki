@@ -30,4 +30,4 @@ If you have sufficient funds, your company will be up and running right away.
 
 There are several things you need to know about running a company, these are all detailed on the [[Companies|Companies]] page.
 
-For more information on which commands are available, visit the [[Commands|Commands]] page.
+For more information on which commands are available, visit the [[Command Reference|Command Reference]] page.
