@@ -1,5 +1,3 @@
-# Dragon Business 2
-
 A [Sponge](https://www.spongepowered.org/) powered Minecraft plugin
 
 ## What is Dragon Business?
