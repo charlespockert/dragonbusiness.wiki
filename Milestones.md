@@ -1,6 +1,14 @@
 # Milestones
 
-Value Milestones give you rewards and double your stocks.
+Value Milestones give you rewards and double your stocks. Each Milestone can only be triggered once per company
+
+## Milestone Rewards
+
+Possible rewards include:
+
+* Permissions
+* Command triggered
+
 
 ## Milestone Intervals
 
