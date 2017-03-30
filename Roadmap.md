@@ -152,4 +152,9 @@ Shows the portfolio for the player
 `/c market`  
 Shows stocks on the market  
 `/c takeover <companyName>`  
-Take over a company
+Take over a company  
+
+
+## Nations Integration
+
+Assign a Nation to a Company to allow triggering of Nation commands
